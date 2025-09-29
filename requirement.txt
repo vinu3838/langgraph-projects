@@ -1,0 +1,15 @@
+ipykernel
+langchain
+langchain_community
+langchain-google-genai
+python-dotenv
+langgraph
+grandalf
+pydantic
+langchain-groq
+langgraph-checkpoint-sqlite
+langchain_huggingface
+sentence-transformers
+chromadb
+unstructured
+langchain_chroma
